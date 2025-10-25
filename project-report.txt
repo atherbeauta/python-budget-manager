@@ -1,0 +1,54 @@
+CSE 111 — W07 Final Project Report
+Student Name: Kazadi Athanase Muamba
+
+---------------------------------------
+1. Table of Work
+---------------------------------------
+| Date       | Time Spent | Description of Work                                  |
+|-----------|------------|------------------------------------------------------|
+| Oct 10    | 2h         | Planned project structure and functions              |
+| Oct 11    | 3h         | Implemented add_income, add_expense, calculate totals |
+| Oct 12    | 2h         | Implemented calculate_balance, list functions, display summary |
+| Oct 13    | 2h         | Implemented save/load CSV functionality             |
+| Oct 14    | 3h         | Tested all functions with pytest, debugged errors   |
+
+Total time worked: 12 hours
+
+---------------------------------------
+2. Project Description
+---------------------------------------
+Project Title: Personal Budget Manager
+
+This program helps users manage their personal finances by tracking income and expenses. 
+It allows users to add income and expenses, calculate totals, display a summary, and save or load data from a CSV file. 
+The program provides feedback if the user exceeds their budget, helping them make informed financial decisions.
+
+---------------------------------------
+3. Function Overview
+---------------------------------------
+- add_income(amount, source, date): Adds an income entry
+- add_expense(amount, category, date): Adds an expense entry
+- calculate_total_income(): Returns the total income
+- calculate_total_expenses(): Returns the total expenses
+- calculate_balance(): Returns the current balance
+- list_expenses_by_category(category): Lists expenses filtered by category
+- list_income_by_source(source): Lists income filtered by source
+- display_budget_summary(): Prints a summary of the budget
+- save_budget_data(filename): Saves budget data to a CSV file
+- load_budget_data(filename): Loads budget data from a CSV file
+- main(): Interactive menu to operate the program
+
+---------------------------------------
+4. Testing
+---------------------------------------
+Test file: test_budget_manager.py
+Number of test functions: 4
+All tests passed using pytest.
+Each test function contains at least 2 calls and 2 assertions.
+
+---------------------------------------
+5. Reflection
+---------------------------------------
+This project helped me learn how to structure Python programs using multiple reusable functions,
+handle user input safely, work with CSV files for persistent data storage, and test functions using pytest.
+It also reinforced good programming practices such as commenting, naming conventions, and modular design.

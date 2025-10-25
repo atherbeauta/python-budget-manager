@@ -1,0 +1,41 @@
+CSE 111 Proposal for a Student Chosen Program
+
+1. What is the title of your program?
+Personal Budget Manager
+
+2. What real-world problem will your program address or help to solve?
+Managing personal finances can be challenging, especially when keeping track of income, expenses, and savings goals. This program will help users monitor their monthly budget, categorize spending, calculate totals, and provide alerts if they exceed budget limits. By automating these calculations, users can better manage their money and make informed financial decisions.
+
+3. What will you learn from developing this program?
+- How to structure a program with multiple reusable functions.
+- How to read from and write to CSV files for storing budget data.
+- How to handle user input safely and validate data.
+- How to write and run test functions using pytest to ensure accuracy.
+- How to apply Python modules such as datetime and math in real-world scenarios.
+
+4. What Python modules will your program use?
+- csv
+- datetime
+- math
+- pytest
+
+5. List the names of functions you will need
+- add_expense(amount, category, date)
+- add_income(amount, source, date)
+- calculate_total_expenses()
+- calculate_total_income()
+- calculate_balance()
+- list_expenses_by_category(category)
+- list_income_by_source(source)
+- display_budget_summary()
+- save_budget_data(filename)
+- load_budget_data(filename)
+
+6. List the names of the test functions you will write
+- test_add_expense()
+- test_add_income()
+- test_calculate_total_expenses()
+- test_calculate_total_income()
+- test_calculate_balance()
+- test_list_expenses_by_category()
+- test_list_income_by_source()
